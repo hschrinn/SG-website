@@ -1,4 +1,26 @@
+// Apply saved theme before DOMContentLoaded to prevent flash
+(function () {
+  var saved = localStorage.getItem('sg-theme');
+  if (saved === 'light') {
+    document.documentElement.setAttribute('data-theme', 'light');
+  }
+})();
+
 document.addEventListener('DOMContentLoaded', function () {
+
+  // --- Theme toggle ---
+  var themeToggle = document.getElementById('themeToggle');
+
+  themeToggle.addEventListener('click', function () {
+    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
+    if (isLight) {
+      document.documentElement.removeAttribute('data-theme');
+      localStorage.setItem('sg-theme', 'dark');
+    } else {
+      document.documentElement.setAttribute('data-theme', 'light');
+      localStorage.setItem('sg-theme', 'light');
+    }
+  });
 
   // --- Navbar scroll effect ---
   var navbar = document.getElementById('navbar');

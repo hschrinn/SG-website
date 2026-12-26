@@ -34,9 +34,33 @@
     </div>
     <ul class="nav-links" id="navLinks">
       <li><a href="#home">Home</a></li>
-      <li><a href="#sportarten">Sportarten</a></li>
-      <li><a href="#verein">Verein</a></li>
-      <li><a href="#aktuelles">Aktuelles</a></li>
+      <li class="has-dropdown">
+        <a href="#sportarten">Sportarten</a>
+        <ul class="dropdown">
+          <li><a href="#sportarten">Badminton</a></li>
+          <li><a href="#sportarten">Fussball</a></li>
+          <li><a href="#sportarten">Gorodki</a></li>
+          <li><a href="#sportarten">Jedermann</a></li>
+          <li><a href="#sportarten">Tennis</a></li>
+          <li><a href="#sportarten">Volleyball</a></li>
+          <li class="dropdown-divider"></li>
+          <li><a href="#trainingszeiten">Trainingszeiten</a></li>
+        </ul>
+      </li>
+      <li><a href="#trainingszeiten">Trainingszeiten</a></li>
+      <li class="has-dropdown">
+        <a href="#verein">Der Verein</a>
+        <ul class="dropdown">
+          <li><a href="#verein">Verein</a></li>
+          <li><a href="#gremien">Vorstand</a></li>
+          <li><a href="#gremien">Hauptausschuss</a></li>
+          <li><a href="#kontakt">Mitgliedschaft</a></li>
+          <li><a href="#kontakt">Anfahrt</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+        </ul>
+      </li>
       <li><a href="#kontakt">Kontakt</a></li>
       <li><a href="#kontakt" class="nav-cta">Mitglied werden</a></li>
     </ul>
@@ -67,12 +91,12 @@
         <span class="stat-label">Sportarten</span>
       </div>
       <div class="stat">
-        <span class="stat-number" data-count="57">0</span>
-        <span class="stat-label">Jahre Tradition</span>
+        <span class="stat-number" data-count="570">0</span>
+        <span class="stat-label">Mitglieder</span>
       </div>
       <div class="stat">
-        <span class="stat-number" data-count="1">0</span>
-        <span class="stat-label">Gemeinschaft</span>
+        <span class="stat-number" data-count="59">0</span>
+        <span class="stat-label">Jahre Tradition</span>
       </div>
     </div>
   </div>
@@ -104,11 +128,11 @@
           </svg>
         </div>
         <h3 class="sport-card-title">Fussball</h3>
-        <p class="sport-card-desc">Aktive Mannschaften, Alte Herren und ein starkes Jugendprogramm von Bambinis bis A-Jugend. Spielbetrieb auf unserem Kunstrasenplatz.</p>
+        <p class="sport-card-desc">Zwei aktive Mannschaften, Alte Herren und Jugendteams von Bambinis bis B-Jugend. Training auf Kunstrasen- und Rasenplatz (Seewaldstadion).</p>
         <div class="sport-card-tags">
-          <span>Aktive</span><span>AH</span><span>Jugend</span>
+          <span>Di+Fr 19:00</span><span>AH Mi 19:00</span><span>Jugend</span>
         </div>
-        <a href="#kontakt" class="sport-card-link">Mehr erfahren &rarr;</a>
+        <a href="#trainingszeiten" class="sport-card-link">Trainingszeiten &rarr;</a>
       </article>
 
       <article class="sport-card reveal" style="--accent: #2a9d8f;">
@@ -121,11 +145,11 @@
           </svg>
         </div>
         <h3 class="sport-card-title">Tennis</h3>
-        <p class="sport-card-desc">Tennisabteilung mit eigenem Clubheim, mehreren Plätzen und einer lebendigen Gemeinschaft. Vermietung des Clubheims möglich.</p>
+        <p class="sport-card-desc">Seit 1976 mit eigenem Clubheim und Sandplätzen. Tennisschule Gabi Maier bietet Training für alle Altersgruppen. Clubheim-Vermietung an Mitglieder.</p>
         <div class="sport-card-tags">
-          <span>Plätze</span><span>Clubheim</span><span>Turniere</span>
+          <span>2 Sandplätze</span><span>Clubheim</span><span>Tennisschule</span>
         </div>
-        <a href="#kontakt" class="sport-card-link">Mehr erfahren &rarr;</a>
+        <a href="#trainingszeiten" class="sport-card-link">Trainingszeiten &rarr;</a>
       </article>
 
       <article class="sport-card reveal" style="--accent: #e9c46a;">
@@ -138,11 +162,11 @@
           </svg>
         </div>
         <h3 class="sport-card-title">Badminton</h3>
-        <p class="sport-card-desc">Badminton für alle Spielstärken. Kostenloses Probetraining und Einzeltraining verfügbar. Regelmäßige Trainingszeiten.</p>
+        <p class="sport-card-desc">Montags 20&ndash;22 Uhr in der Turnhalle des Albert-Einstein-Gymnasiums. 4 Felder, bis zu 25 Spieler, alle Spielstärken willkommen.</p>
         <div class="sport-card-tags">
-          <span>Probetraining</span><span>Alle Level</span>
+          <span>Mo 20&ndash;22 Uhr</span><span>AEG-Halle</span>
         </div>
-        <a href="#kontakt" class="sport-card-link">Mehr erfahren &rarr;</a>
+        <a href="#trainingszeiten" class="sport-card-link">Trainingszeiten &rarr;</a>
       </article>
 
       <article class="sport-card reveal" style="--accent: #457b9d;">
@@ -154,11 +178,11 @@
           </svg>
         </div>
         <h3 class="sport-card-title">Volleyball</h3>
-        <p class="sport-card-desc">Volleyball-Abteilung mit regelmäßigem Trainings- und Spielbetrieb. Neue Spielerinnen und Spieler sind herzlich willkommen.</p>
+        <p class="sport-card-desc">Freizeitteam mit Spass am Spiel seit ca. 1980. Jeder kann mitmachen &ndash; alle Spielstärken willkommen.</p>
         <div class="sport-card-tags">
-          <span>Training</span><span>Team</span>
+          <span>Freizeitteam</span><span>Alle Level</span>
         </div>
-        <a href="#kontakt" class="sport-card-link">Mehr erfahren &rarr;</a>
+        <a href="#kontakt" class="sport-card-link">Kontakt &rarr;</a>
       </article>
 
       <article class="sport-card reveal" style="--accent: #f4a261;">
@@ -172,11 +196,11 @@
           </svg>
         </div>
         <h3 class="sport-card-title">Gorodki</h3>
-        <p class="sport-card-desc">Traditioneller russischer Wurfsport mit einer aktiven Abteilung. Termine, Turniere und Bildergalerie.</p>
+        <p class="sport-card-desc">Ca. 30 Mitglieder mit aktiver Kinder- und Jugendmannschaft. Teilnahme an internationalen Turnieren. Trainingsort: In Bühlen 30, Tennisplatz 4.</p>
         <div class="sport-card-tags">
-          <span>Tradition</span><span>Turniere</span>
+          <span>Jugend</span><span>International</span>
         </div>
-        <a href="#kontakt" class="sport-card-link">Mehr erfahren &rarr;</a>
+        <a href="#kontakt" class="sport-card-link">Kontakt &rarr;</a>
       </article>
 
       <article class="sport-card reveal" style="--accent: #6a4c93;">
@@ -190,11 +214,11 @@
           </svg>
         </div>
         <h3 class="sport-card-title">Jedermann</h3>
-        <p class="sport-card-desc">Sport für alle – unabhängig von Alter und Leistungsniveau. Unser offenes Sportangebot für die ganze Familie.</p>
+        <p class="sport-card-desc">Eltern-Kind-Turnen, Frauen-Gymnastik und Herren-Sport in der Turnhalle der Schillerschule. Kostenloses Schnuppern jederzeit.</p>
         <div class="sport-card-tags">
-          <span>Alle Altersgruppen</span><span>Offen</span>
+          <span>Do + Fr</span><span>Schillerschule</span>
         </div>
-        <a href="#kontakt" class="sport-card-link">Mehr erfahren &rarr;</a>
+        <a href="#trainingszeiten" class="sport-card-link">Trainingszeiten &rarr;</a>
       </article>
 
     </div>
@@ -208,8 +232,8 @@
       <div class="verein-content reveal">
         <span class="section-tag">Unser Verein</span>
         <h2 class="section-title">Seit 1967 in Orschel-Hagen</h2>
-        <p>Die SG Reutlingen e.V. wurde 1967 im Reutlinger Stadtteil Orschel-Hagen gegründet und bietet ihren Mitgliedern seitdem vielseitige Sportangebote an.</p>
-        <p>Ob Mannschaftssport oder individuelle Betätigung – unser Verein steht für Gemeinschaft, Zusammenhalt und die Freude am Sport. Wir heißen alle willkommen, die Spaß an Bewegung und sportlichem Miteinander haben.</p>
+        <p>Die SG Reutlingen e.V. ist ein eingetragener Sportverein im Reutlinger Stadtteil Orschel-Hagen. Seit der Gründung 1967 bieten wir unseren ca. 570 Mitgliedern sechs Abteilungen: Badminton, Fussball, Gorodki, Jedermann, Tennis und Volleyball.</p>
+        <p>Unsere Sportanlage mit Kunstrasenplatz, Rasenplatz, Tennisplätzen, Clubheim und der Gaststätte Split bietet für jeden etwas. 2017 feierten wir unser 50-jähriges Bestehen.</p>
         <div class="verein-features">
           <div class="verein-feature">
             <div class="verein-feature-icon">
@@ -217,7 +241,7 @@
             </div>
             <div>
               <strong>Tradition & Werte</strong>
-              <span>Über 57 Jahre Vereinsgeschichte</span>
+              <span>Seit 1967 &ndash; fast 60 Jahre Vereinsgeschichte</span>
             </div>
           </div>
           <div class="verein-feature">
@@ -225,7 +249,7 @@
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
             </div>
             <div>
-              <strong>Für Jeden</strong>
+              <strong>Ca. 570 Mitglieder</strong>
               <span>Sechs Abteilungen, alle Altersgruppen</span>
             </div>
           </div>
@@ -234,8 +258,8 @@
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
             </div>
             <div>
-              <strong>Zuhause</strong>
-              <span>Sportanlage in Orschel-Hagen</span>
+              <strong>Sportanlage & Gaststätte</strong>
+              <span>Kunstrasen, Tennisplätze, Gaststätte Split</span>
             </div>
           </div>
         </div>
@@ -256,7 +280,7 @@
 </section>
 
 <!-- GREMIEN -->
-<section class="section gremien">
+<section class="section gremien" id="gremien">
   <div class="section-inner">
     <div class="section-header reveal">
       <span class="section-tag">Organisation</span>
@@ -269,21 +293,97 @@
           <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 1 0-16 0"/></svg>
         </div>
         <h4>Vorstand</h4>
-        <p>Der Vorstand leitet den Verein und vertritt die SG Reutlingen nach außen.</p>
+        <ul class="gremien-list">
+          <li><strong>Ehrenvorsitzender:</strong> J&uuml;rgen Vocke</li>
+          <li><strong>1. Vorsitzender:</strong> Raimund Eckmann</li>
+          <li><strong>Stv. Vorsitzender:</strong> Harald G&ouml;tz</li>
+          <li><strong>Stv. Vorsitzende:</strong> Svetlana Dieser</li>
+          <li><strong>Kassenwart:</strong> Timo Sulz</li>
+          <li><strong>Schriftf&uuml;hrer:</strong> Holger Ostrowski</li>
+          <li><strong>Jugendwart:</strong> Maurizio Serio</li>
+        </ul>
       </div>
       <div class="gremien-card reveal">
         <div class="gremien-icon">
           <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
         </div>
-        <h4>Hauptausschuss</h4>
-        <p>Der Hauptausschuss berät den Vorstand und vertritt die Abteilungen des Vereins.</p>
+        <h4>Abteilungsleiter</h4>
+        <ul class="gremien-list">
+          <li><strong>Badminton:</strong> Ljuba W&uuml;nderich</li>
+          <li><strong>Fussball:</strong> Alexander R&ouml;stel</li>
+          <li><strong>Gorodki:</strong> Svetlana Dieser</li>
+          <li><strong>Jedermann:</strong> Birgit Schweiker</li>
+          <li><strong>Tennis:</strong> Walter Haser</li>
+          <li><strong>Volleyball:</strong> Franz Haditsch</li>
+        </ul>
+        <p style="margin-top: 0.5rem; font-size: 0.85rem; opacity: 0.7;">Beisitzer: Stefan Bastian, Oleg Fichtner</p>
       </div>
       <div class="gremien-card reveal">
         <div class="gremien-icon">
           <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
         </div>
-        <h4>Abteilungen</h4>
-        <p>Sechs Abteilungen organisieren den Sportbetrieb und die Trainingsangebote eigenständig.</p>
+        <h4>Gastst&auml;tte Split</h4>
+        <p>Das Restaurant Split im SG Sportheim wird von Dejan Tolic betrieben.</p>
+        <ul class="gremien-list">
+          <li><strong>Adresse:</strong> In B&uuml;hlen 30, 72768 Reutlingen</li>
+          <li><strong>Telefon:</strong> 0162 7528404</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRAININGSZEITEN -->
+<section class="section trainingszeiten" id="trainingszeiten">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <span class="section-tag">Wann & Wo</span>
+      <h2 class="section-title">Trainingszeiten</h2>
+      <p class="section-desc">&Uuml;bersicht aller Trainingszeiten unserer Abteilungen.</p>
+    </div>
+    <div class="training-grid">
+      <div class="training-card reveal">
+        <h4 style="color: #e63946;">Fussball</h4>
+        <table class="training-table">
+          <tr><td>Aktive (I + II)</td><td>Di + Fr, 19:00&ndash;20:30</td><td>Kunstrasenplatz</td></tr>
+          <tr><td>Alte Herren</td><td>Mi, 19:00</td><td>Kunstrasenplatz</td></tr>
+          <tr><td>B-Jugend</td><td>Di + Do, 17:30&ndash;19:00</td><td>Kunstrasenplatz</td></tr>
+          <tr><td>C-Jugend</td><td>Mo + Do, 17:30&ndash;19:00</td><td>Kunstrasenplatz</td></tr>
+          <tr><td>D-Jugend</td><td>Mo + Mi, 17:30&ndash;19:00</td><td>SG Reutlingen</td></tr>
+          <tr><td>E1-Jugend</td><td>Mo + Mi, 17:30&ndash;19:00</td><td>SV Rommelsbach</td></tr>
+          <tr><td>F-Jugend</td><td>Mo + Mi, 17:00&ndash;18:30</td><td>Kunstrasenplatz</td></tr>
+          <tr><td>Bambinis</td><td>Mo, 17:00&ndash;18:00</td><td>Kunstrasenplatz</td></tr>
+        </table>
+      </div>
+      <div class="training-card reveal">
+        <h4 style="color: #2a9d8f;">Tennis</h4>
+        <table class="training-table">
+          <tr><td>Senioren Training</td><td>Mo, ab 18:00</td><td>Platz 1</td></tr>
+          <tr><td>Tennisschule</td><td>Mo, ab 17:00</td><td>Platz 2</td></tr>
+          <tr><td>Seniorinnen</td><td>Di, 10:00&ndash;12:00</td><td>Platz 1</td></tr>
+          <tr><td>Tennisschule</td><td>Mi, ab 18:30</td><td>Platz 1</td></tr>
+          <tr><td>Hobbytraining</td><td>Mi, 18:30&ndash;20:00</td><td>Platz 2</td></tr>
+          <tr><td>Spieltreff</td><td>Do, ab 19:00</td><td>Platz 2</td></tr>
+          <tr><td>Kindertraining</td><td>Fr, Nachmittag</td><td>Platz 1+2</td></tr>
+          <tr><td>Tennisschule</td><td>Sa, 10:00&ndash;13:00</td><td>Platz 1</td></tr>
+        </table>
+        <p class="training-note">Tennisschule: Gabi Maier</p>
+      </div>
+      <div class="training-card reveal">
+        <h4 style="color: #e9c46a;">Badminton</h4>
+        <table class="training-table">
+          <tr><td>Alle Spielst&auml;rken</td><td>Mo, 20:00&ndash;22:00</td><td>AEG-Turnhalle</td></tr>
+        </table>
+        <p class="training-note">Turnhalle Albert-Einstein-Gymnasium, Rommelsbacher Str. 63, 72760 Reutlingen. Max. 20&ndash;25 Spieler, 4 Felder.</p>
+      </div>
+      <div class="training-card reveal">
+        <h4 style="color: #6a4c93;">Jedermann</h4>
+        <table class="training-table">
+          <tr><td>Eltern-Kind-Turnen</td><td>Do, 16:00&ndash;17:00 + 17:00&ndash;18:00</td><td>Schillerschule</td></tr>
+          <tr><td>Gymnastik Frauen</td><td>Do, 19:00&ndash;20:30</td><td>Schillerschule</td></tr>
+          <tr><td>Jedermann M&auml;nner</td><td>Fr, 20:00&ndash;21:30</td><td>Schillerschule</td></tr>
+        </table>
+        <p class="training-note">Turnhalle der Schillerschule in Orschel-Hagen (ausgenommen Schulferien). Kostenloses Schnuppern jederzeit.</p>
       </div>
     </div>
   </div>
@@ -301,34 +401,33 @@
       <article class="news-card reveal">
         <div class="news-card-date">
           <span class="news-day">01</span>
-          <span class="news-month">Okt</span>
+          <span class="news-month">Jan</span>
         </div>
         <div class="news-card-body">
-          <h4>Saisonstart Fussball</h4>
-          <p>Die neue Saison hat begonnen! Unsere Aktiven und Jugendmannschaften sind wieder im Spielbetrieb.</p>
-          <a href="#" class="news-link">Weiterlesen &rarr;</a>
+          <h4>Neue Website online</h4>
+          <p>Unsere neue Website ist da! Hier finden Sie alle Informationen rund um den Verein, die Abteilungen und Trainingszeiten.</p>
         </div>
       </article>
       <article class="news-card reveal">
         <div class="news-card-date">
-          <span class="news-day">15</span>
-          <span class="news-month">Sep</span>
+          <span class="news-day">&nbsp;</span>
+          <span class="news-month">&nbsp;</span>
         </div>
         <div class="news-card-body">
-          <h4>Tennis Saisonabschluss</h4>
-          <p>Wir laden alle Mitglieder zum gemütlichen Saisonabschluss im Clubheim ein.</p>
-          <a href="#" class="news-link">Weiterlesen &rarr;</a>
+          <h4>Mitglied werden</h4>
+          <p>Interesse an einer unserer Sportarten? Kontaktieren Sie den jeweiligen Abteilungsleiter oder nutzen Sie unser Kontaktformular.</p>
+          <a href="#kontakt" class="news-link">Kontakt aufnehmen &rarr;</a>
         </div>
       </article>
       <article class="news-card reveal">
         <div class="news-card-date">
-          <span class="news-day">08</span>
-          <span class="news-month">Sep</span>
+          <span class="news-day">&nbsp;</span>
+          <span class="news-month">&nbsp;</span>
         </div>
         <div class="news-card-body">
-          <h4>Kostenloses Probetraining Badminton</h4>
-          <p>Interesse an Badminton? Kommt einfach zum kostenlosen Probetraining vorbei!</p>
-          <a href="#" class="news-link">Weiterlesen &rarr;</a>
+          <h4>Probetraining</h4>
+          <p>Alle Abteilungen bieten kostenloses Schnuppern an. Kommt einfach zu den Trainingszeiten vorbei!</p>
+          <a href="#trainingszeiten" class="news-link">Trainingszeiten &rarr;</a>
         </div>
       </article>
     </div>
@@ -368,20 +467,27 @@
         </div>
         <div class="kontakt-block">
           <div class="kontakt-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          </div>
-          <div>
-            <h5>Stadtteil</h5>
-            <p>Orschel-Hagen, Reutlingen</p>
-          </div>
-        </div>
-        <div class="kontakt-block">
-          <div class="kontakt-icon">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>
           </div>
           <div>
             <h5>E-Mail</h5>
-            <p>info@sg-reutlingen.de</p>
+            <p>info(at)sg-reutlingen.de</p>
+          </div>
+        </div>
+        <div class="kontakt-block">
+          <div class="kontakt-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div>
+            <h5>Abteilungskontakte</h5>
+            <p style="font-size: 0.85rem; line-height: 1.6;">
+              <strong>Badminton:</strong> Ljuba W&uuml;nderich, 0170/3165753<br/>
+              <strong>Fussball:</strong> Alexander R&ouml;stel, 0176/67301050<br/>
+              <strong>Gorodki:</strong> Svetlana Dieser, 0177/8736780<br/>
+              <strong>Jedermann:</strong> Birgit Schweiker, 07121/1388690<br/>
+              <strong>Tennis:</strong> Walter Haser, 07121/321135<br/>
+              <strong>Volleyball:</strong> Franz Haditsch
+            </p>
           </div>
         </div>
         <div class="kontakt-map">
@@ -434,6 +540,39 @@
   </div>
 </section>
 
+<!-- WERBEPARTNER -->
+<section class="section werbepartner">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <span class="section-tag">Unsere Unterst&uuml;tzer</span>
+      <h2 class="section-title">Werbepartner</h2>
+      <p class="section-desc">Wir danken unseren Partnern f&uuml;r ihre Unterst&uuml;tzung.</p>
+    </div>
+    <div class="partner-logos reveal">
+      <div class="partner-logo">
+        <img src="images/sponsors/ftb-breuer.jpg" alt="FTB Breuer" loading="lazy"/>
+        <span>FTB Breuer</span>
+      </div>
+      <div class="partner-logo">
+        <img src="images/sponsors/romina.jpg" alt="Romina" loading="lazy"/>
+        <span>Romina</span>
+      </div>
+      <div class="partner-logo">
+        <img src="images/sponsors/promobil.png" alt="promobil – einfach mehr bewegen" loading="lazy"/>
+        <span>promobil</span>
+      </div>
+      <div class="partner-logo">
+        <img src="images/sponsors/fupa.jpg" alt="FuPa SG Reutlingen" loading="lazy"/>
+        <span>FuPa</span>
+      </div>
+      <div class="partner-logo">
+        <img src="images/sponsors/ksk-reutlingen.jpg" alt="Kreissparkasse Reutlingen" loading="lazy"/>
+        <span>Kreissparkasse Reutlingen</span>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- FOOTER -->
 <footer class="footer">
   <div class="footer-inner">
@@ -471,17 +610,17 @@
         <div class="footer-col">
           <h6>Verein</h6>
           <ul>
-            <li><a href="#verein">Über uns</a></li>
+            <li><a href="#verein">&Uuml;ber uns</a></li>
+            <li><a href="#trainingszeiten">Trainingszeiten</a></li>
             <li><a href="#kontakt">Kontakt</a></li>
             <li><a href="#kontakt">Mitgliedschaft</a></li>
-            <li><a href="#kontakt">Anfahrt</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h6>Rechtliches</h6>
           <ul>
-            <li><a href="#">Impressum</a></li>
-            <li><a href="#">Datenschutz</a></li>
+            <li><a href="impressum.html">Impressum</a></li>
+            <li><a href="datenschutz.html">Datenschutz</a></li>
           </ul>
         </div>
       </div>

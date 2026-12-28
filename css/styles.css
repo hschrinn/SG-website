@@ -1766,3 +1766,161 @@ img {
   font-weight: 500;
 }
 .legal-back:hover { text-decoration: underline; }
+
+/* ================================================================
+   Subpage styles (Sport detail pages)
+   ================================================================ */
+
+.subpage-hero {
+  position: relative;
+  padding: calc(var(--nav-height) + 3rem) 0 3rem;
+  overflow: hidden;
+}
+
+.subpage-hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 40%, color-mix(in srgb, var(--accent) 15%, transparent), transparent 70%),
+    linear-gradient(180deg, var(--dark) 0%, var(--dark-2) 100%);
+  z-index: 0;
+}
+
+.subpage-hero .section-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.subpage-back {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: color 0.2s var(--ease);
+}
+
+.subpage-back:hover {
+  color: var(--accent, var(--red));
+}
+
+.subpage-hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.subpage-sport-logo {
+  width: 80px;
+  height: 80px;
+  border-radius: var(--radius);
+  object-fit: cover;
+  border: 2px solid var(--glass-border);
+}
+
+.subpage-hero-content h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  color: var(--white);
+  line-height: 1.1;
+}
+
+.subpage-hero-desc {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+.subpage-content {
+  max-width: 800px;
+}
+
+.subpage-content h3 {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: var(--white);
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.subpage-content p {
+  color: var(--text);
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.subpage-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 1.5rem;
+}
+
+.subpage-list li {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.subpage-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.6em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent, var(--red));
+}
+
+.subpage-contacts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.subpage-team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.subpage-team-card {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+}
+
+.subpage-team-card h4 {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+}
+
+.subpage-team-card p {
+  color: var(--text);
+  line-height: 1.5;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .subpage-hero {
+    padding: calc(var(--nav-height) + 2rem) 0 2rem;
+  }
+  .subpage-sport-logo {
+    width: 60px;
+    height: 60px;
+  }
+  .subpage-team-grid {
+    grid-template-columns: 1fr;
+  }
+}

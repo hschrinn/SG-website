@@ -11,12 +11,58 @@
 </head>
 <body>
 
-<nav class="navbar" id="navbar">
+<nav class="navbar scrolled" id="navbar">
   <div class="nav-inner">
     <a href="index.html" class="nav-brand">
       <img src="images/sg-logo.jpg" alt="SG Reutlingen Logo" class="nav-logo"/>
       <span class="nav-brand-text">Reutlingen</span>
     </a>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Farbmodus wechseln">
+        <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Men&uuml; &ouml;ffnen">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li class="has-dropdown">
+        <a href="index.html#sportarten">Sportarten</a>
+        <ul class="dropdown">
+          <li class="dropdown-header">Badminton</li>
+          <li><a href="badminton/index.html">Aktuelles</a></li>
+          <li><a href="badminton/wir-ueber-uns.html">Wir &uuml;ber uns</a></li>
+          <li class="dropdown-divider"></li>
+          <li class="dropdown-header">Fussball</li>
+          <li><a href="fussball/index.html">Abteilungsleitung</a></li>
+          <li><a href="fussball/jugend/index.html">Jugend</a></li>
+          <li class="dropdown-divider"></li>
+          <li class="dropdown-header">Weitere</li>
+          <li><a href="gorodki/index.html">Gorodki</a></li>
+          <li><a href="jedermann/index.html">Jedermann</a></li>
+          <li><a href="tennis/index.html">Tennis</a></li>
+          <li><a href="volleyball/index.html">Volleyball</a></li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <a href="verein/index.html">Der Verein</a>
+        <ul class="dropdown">
+          <li><a href="verein/index.html">Verein</a></li>
+          <li><a href="verein/vorstand.html">Vorstand</a></li>
+          <li><a href="verein/hauptausschuss.html">Hauptausschuss</a></li>
+          <li><a href="verein/mitgliedschaft.html">Mitgliedschaft</a></li>
+          <li><a href="verein/anfahrt.html">Anfahrt</a></li>
+          <li><a href="verein/kontakt.html">Kontakt</a></li>
+          <li class="dropdown-divider"></li>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+        </ul>
+      </li>
+      <li><a href="verein/kontakt.html">Kontakt</a></li>
+      <li><a href="verein/mitgliedschaft.html" class="nav-cta">Mitglied werden</a></li>
+    </ul>
   </div>
 </nav>
 

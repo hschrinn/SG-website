@@ -157,7 +157,8 @@ document.addEventListener('DOMContentLoaded', function () {
       btn.disabled = true;
 
       var data = new FormData(form);
-      fetch('send-mail.php', { method: 'POST', body: data })
+      var action = form.getAttribute('data-action') || 'send-mail.php';
+      fetch(action, { method: 'POST', body: data })
         .then(function (res) { return res.json(); })
         .then(function (json) {
           if (json.ok) {

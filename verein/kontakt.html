@@ -105,37 +105,78 @@
       <span class="section-tag">Schreib uns</span>
       <h2 class="section-title">Kontakt zum Verein</h2>
       
-      <p><strong>SG Reutlingen e.V.</strong><br/>In B&uuml;hlen 30<br/>72768 Reutlingen</p>
-      <p>E-Mail: info(at)sg-reutlingen.de</p>
-
-      <h3>Abteilungskontakte</h3>
-      <div class="subpage-team-grid">
-        <div class="subpage-team-card">
-          <h4>Badminton</h4>
-          <p>Ljuba W&uuml;nderich<br/>Tel. 0170 / 3165753</p>
+      <div class="kontakt-grid">
+        <div class="kontakt-info">
+          <div class="kontakt-block">
+            <div class="kontakt-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <h5>Adresse</h5>
+              <p>SG Reutlingen e.V.<br/>In B&uuml;hlen 30<br/>72768 Reutlingen</p>
+            </div>
+          </div>
+          <div class="kontakt-block">
+            <div class="kontakt-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>
+            </div>
+            <div>
+              <h5>E-Mail</h5>
+              <p>info(at)sg-reutlingen.de</p>
+            </div>
+          </div>
+          <div class="kontakt-block">
+            <div class="kontakt-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <h5>Abteilungskontakte</h5>
+              <p style="font-size: 0.85rem; line-height: 1.6;">
+                <strong>Badminton:</strong> Ljuba W&uuml;nderich, 0170/3165753<br/>
+                <strong>Fussball:</strong> Alexander R&ouml;stel, 0176/67301050<br/>
+                <strong>Gorodki:</strong> Svetlana Dieser, 0177/8736780<br/>
+                <strong>Jedermann:</strong> Birgit Schweiker, 07121/1388690<br/>
+                <strong>Tennis:</strong> Walter Haser, 07121/321135<br/>
+                <strong>Volleyball:</strong> Franz Haditsch
+              </p>
+            </div>
+          </div>
         </div>
-        <div class="subpage-team-card">
-          <h4>Fussball</h4>
-          <p>Alexander R&ouml;stel<br/>Tel. 0176 / 67301050</p>
-        </div>
-        <div class="subpage-team-card">
-          <h4>Gorodki</h4>
-          <p>Svetlana Dieser<br/>Tel. 0177 / 8736780</p>
-        </div>
-        <div class="subpage-team-card">
-          <h4>Jedermann</h4>
-          <p>Birgit Schweiker<br/>Tel. 07121 / 1388690</p>
-        </div>
-        <div class="subpage-team-card">
-          <h4>Tennis</h4>
-          <p>Walter Haser<br/>Tel. 07121 / 321135</p>
-        </div>
-        <div class="subpage-team-card">
-          <h4>Volleyball</h4>
-          <p>Franz Haditsch</p>
+        <div class="kontakt-form-wrap">
+          <form class="kontakt-form" id="contactForm" data-action="../send-mail.php">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required placeholder="Dein Name"/>
+              </div>
+              <div class="form-group">
+                <label for="email">E-Mail</label>
+                <input type="email" id="email" name="email" required placeholder="deine@email.de"/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="betreff">Betreff</label>
+              <select id="betreff" name="betreff">
+                <option value="">Bitte w&auml;hlen...</option>
+                <option value="mitgliedschaft">Mitgliedschaft</option>
+                <option value="fussball">Fussball</option>
+                <option value="tennis">Tennis</option>
+                <option value="badminton">Badminton</option>
+                <option value="volleyball">Volleyball</option>
+                <option value="gorodki">Gorodki</option>
+                <option value="jedermann">Jedermann</option>
+                <option value="sonstiges">Sonstiges</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="nachricht">Nachricht</label>
+              <textarea id="nachricht" name="nachricht" rows="5" required placeholder="Deine Nachricht..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Nachricht senden</button>
+          </form>
         </div>
       </div>
-    
+
     </div>
   </div>
 </section>

@@ -64,12 +64,12 @@ $body .= "Nachricht:\n";
 $body .= "----------\n";
 $body .= $nachricht . "\n";
 
-$headers  = "From: noreply@sg-reutlingen.de\r\n";
+$headers  = "From: info@sg-reutlingen.de\r\n";
 $headers .= "Reply-To: " . $email . "\r\n";
 $headers .= "Content-Type: text/plain; charset=UTF-8\r\n";
 $headers .= "X-Mailer: SG-Reutlingen-Kontaktformular\r\n";
 
-$sent = mail($to, '=?UTF-8?B?' . base64_encode($subject) . '?=', $body, $headers);
+$sent = mail($to, '=?UTF-8?B?' . base64_encode($subject) . '?=', $body, $headers, '-f info@sg-reutlingen.de');
 
 if ($sent) {
     $_SESSION['last_mail'] = $now;
